@@ -1,0 +1,14 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin: 50px;
+}
+
+.exibir {
+  font-size: 3em;
+  margin-bottom: 60px;
+}
+
+.botao-reniciar {
+  cursor: pointer;
+}

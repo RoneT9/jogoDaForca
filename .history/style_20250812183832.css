@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin: 50px;
+}
+
+.exibir {
+  font-size: 3em;
+  margin-bottom: 60px;
+}
+
+#botao-reniciar {
+  cursor: pointer;
+  padding: 5px 7px;
+  border-radius: 4px;
+  border: none;
+  background-color: rgb(6, 159, 6);
+  font-weight: 600;
+  font-size: 17px;
+  color: azure;
+  transition: 0.5s ease;
+}
+#botao-reniciar:hover {
+  background-color: rgb(50, 92, 7);
+  opacity: 0.8;
+}
+
+#letras-chutadas {
+  font-size: 30px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 500;
+}
+
+#mensagem {
+  font-size: 19px;
+  color: blue;
+  font-weight: bold;
+}
+
+#entrada-letra {
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  border: 2px solid gray;
+  height: 20px;
+}
+
+#btn-chutar {
+  cursor: pointer;
+  padding: 5x 5px;
+  border-radius: 4px;
+  border: none;
+  background-color: rgb(3, 25, 82);
+  font-weight: 600;
+  font-size: 17px;
+  color: azure;
+  transition: 0.5s ease;
+}
+
+#btn-chutar:hover {
+  opacity: 0.8;
+}

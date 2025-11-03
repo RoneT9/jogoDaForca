@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JOGO DA FORCA</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Jogo da forca</h1>
+    <img id="imagem" src="/imagens/foca0.png" alt="" />
+    <div id="exibir">ss</div>
+    <br />
+    <input
+      id="entrada-letra"
+      type="text"
+      placeholder="chute uma letra"
+      maxlength="1"
+    />
+
+    <button id="btn-chutar" onclick=" chutarLetra()">Chuta</button>
+
+    <h2 style="color: rgb(79, 5, 136)">Letras chutadas</h2>
+    <div id="letras-chutadas"></div>
+    <br />
+    <div id="mensagem">voce ganho!!!</div>
+    <br />
+    <button id="botao-reniciar">Recomeça</button><br />
+
+    <script src="script.js"></script>
+  </body>
+</html>

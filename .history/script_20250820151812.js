@@ -1,0 +1,43 @@
+//lista de palavra do jogo
+const listaPalavras = ["javascript", "html", "css"];
+
+let palavraEscolhida;
+let exibicaoPalavra;
+let letrasChutadas;
+let tentativasResentes;
+let numerosErros;
+
+//funçao para iniciar o jogo
+function inicarJogo() {
+  //escolher uma palavra aleatoria da lista
+  palavraEscolhida =
+    listaPalavras[Math.floor(Math.random() * listaPalavras.length)];
+  console.log(palavraEscolhida);
+
+  //inicializar a exibiçao com undeliner
+  exibicaoPalavra = Array(palavraEscolhida.length).fill("_");
+  console.log(exibicaoPalavra);
+
+  //inicializar a lista de palavras chutadas
+  letrasChutadas = [];
+
+  //definir o numero maximo de tentativas
+  tentativasResentes = 7;
+
+  //inicializa o numero de erros
+  numerosErros = 7;
+
+  atualizarExibiçao();
+}
+
+function atualizarExibiçao() {
+  document.getElementById("exibicao-palavra").innerText =
+    exibicaoPalavra.join(" ");
+
+  document.getElementById("entrada-letra").innerText = `${letrasChutadas.join(
+    ", "
+  )}`;
+
+  document.getElementById("imagem").src = `img/foca${numerosErros}.png`;
+}
+window.load = inicarJogo();

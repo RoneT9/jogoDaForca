@@ -1,0 +1,56 @@
+//*lista de palavra para o jogo
+const listaPalavras = ["html", "javascript", "css", "yootube"];
+let palavraEscolida;
+let exibiçaoPalavra;
+let letrasChutadas;
+let tentativasRestante;
+let numeroErros;
+
+//*funçao para iniciar o jogo
+function iniciarJogo() {
+  //escolhe uma palavra aleatoria da lista
+  palavraEscolida =
+    listaPalavras[Math.floor(Math.random() * listaPalavras.length)];
+  console.log(listaPalavras);
+
+  //inicializar a exibiçao com underscores "_"
+  exibiçaoPalavra = Array(palavraEscolida.length).fill("_");
+  console.log(exibiçaoPalavra);
+
+  //inicializar a lista de palavras chutadas
+  letrasChutadas = [];
+
+  //definir o numero maximo de tentativas
+  tentativasRestante = 7;
+
+  // inicializar o numero de erros
+  numeroErros = 0;
+  atualizarExibiçao();
+
+  function atualizarExibiçao() {
+    document.getElementById("exibir").innerHTML = exibiçaoPalavra.join(" ");
+    document.getElementById(
+      "letras-chutadas"
+    ).innerHTML = `${letrasChutadas.join(", ")}`;
+
+    document.getElementById("imagem").src = `imagens/foca${numeroErros}.png`;
+
+    //verifica se o jogo terminou
+    if (tentativasRestante === 0) {
+      encerrarJogo("voce foi eliminado");
+    } else if (!exibiçaoPalavra.includes("_")) {
+      encerrarJogo("parabens! voce venceu");
+    }
+  }
+
+  function encerrarJogo(mensagem) {
+    //desabilitar o campo de abilitação
+    document.getElementById("entrada-letra").Disabled = true;
+    //exibir mensagem 
+    document.getElementById("mensagem')
+
+
+  }
+}
+
+window.load = iniciarJogo();
